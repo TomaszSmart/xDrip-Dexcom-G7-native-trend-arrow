@@ -84,6 +84,7 @@ Alternatywa bez CLI: PR na GitHubie, base `TomaszSmart/...:native-dexcom-trend` 
 | 2026-12-05 | 2026.12.05 | `4adc375` | `build-20261205-1955-4adc375` |
 | 2026-12-13 | 2026.12.11 | `a995fe9` | `build-20261213-1725-a995fe9` |
 | 2026-12-18 | 2026.12.18 | `78dfd28` | `build-20261218-1509-78dfd28` |
+| 2026-12-22 | 2026.12.22 | `e703323` | `build-20261222-1107-e703323` |
 
 Ważne zmiany upstreamu, które przeszły przez ten fork:
 - 2026.11.20: usunięto wsparcie dla Bubble
@@ -93,5 +94,6 @@ Ważne zmiany upstreamu, które przeszły przez ten fork:
 - 2026.12.05: potwierdzenie przy wyłączaniu alarmów na stałe, ostrzejsza walidacja danych Sync, aplikacje towarzyszące (UI-based collector, wybór jednostek), poprawka kalibracji (zero slope)
 - 2026.12.11: G7 nie loguje już błędu dla pakietu `34000100` (zmiana w `Ob1G5StateMachine`), Home reaguje tylko na komendy zegarka/głosu wysłane przez xDrip, xDripCloud domyślnie włączony, nowe numery seryjne Libre2, Nocturne: usuwanie zabiegów
 - 2026.12.18: Home nie kalibruje ponownie starym pomiarem z glukometru po odbudowie ekranu, xDripSync przez WebSocket, odświeżanie obu widżetów, poprawki Tasker/MacroDroid, Libre: sprawdzanie błędów w historii
+- 2026.12.22: poprawki alarmów (nieoczekiwane zatrzymanie, crash AlertPlayer przy ponownym alarmie), Libre: pomijanie odczytów z pierwszej godziny sensora
 
 Po każdej synchronizacji dopisz wiersz do tabeli powyżej.
